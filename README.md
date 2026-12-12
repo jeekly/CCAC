@@ -1,4 +1,4 @@
-[repository-readme.md](https://github.com/user-attachments/files/36258256/repository-readme.md)
+
 # MMS
 Microgrid Monitoring System
 # CCAC 站端在线监测与协议转换软件套件
