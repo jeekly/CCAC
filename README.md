@@ -497,7 +497,7 @@ CCAC、IEC 61850 服务、I2 上传服务和客户端可能使用相同或相邻
 
 ## 技术支持
 
-- 部署、配置和使用问题可通过主仓库 **Issues**（`https://github.com/microgrid-monitoring/microgrid-monitoring/issues`）反馈。
+- 部署、配置和使用问题可通过仓库 **Issues**反馈。
 - 技术支持邮箱：`jeekly@gmail.com`。
 - 提交问题时建议提供：程序名称与版本、操作系统、现场网络拓扑、复现步骤、相关日志片段（请脱敏）。
 - 请勿上传授权文件、主机标识、设备密码、主站地址等敏感信息。
