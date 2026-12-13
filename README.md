@@ -269,7 +269,7 @@ flowchart LR
 
 ## 下载与发布包
 
-请在本仓库的 **Releases** 页面下载对应版本（主仓库：`https://github.com/microgrid-monitoring/microgrid-monitoring/releases`）。每个发布包均包含可运行程序、配套配置样例、启动脚本和运行所需资源。
+请在本仓库的 **Releases** 页面下载对应版本。每个发布包均包含可运行程序、配套配置样例、启动脚本和运行所需资源。
 
 > **平台说明**：当前 Releases 仅提供 **Windows x64** 发布包。**Linux（x86_64）** 与 **ARM 平台**版本暂不公开提供；如需 Linux 或 ARM 支持，请联系授权方获取适配版本、部署方案和技术支持。
 
