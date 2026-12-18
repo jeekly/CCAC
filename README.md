@@ -1,7 +1,7 @@
 
 [![演示](docs/images/video-mms-cover.png)](https://www.bilibili.com/video/BV1pQUTzhEcN/?share_source=copy_web&vd_source=8178566076b631ba60f89bd001044a6e "观看演示")
 
-# MMS-CCAC
+# MMS-CCAC (laeth@foxmail.com)
 Microgrid Monitoring System
 # CCAC 站端在线监测与协议转换软件套件
 
